@@ -1,3 +1,25 @@
+# qiskit-community-tutorials
+
+## Overview
+
+Community-contributed Qiskit notebooks; upstream educational reference material.
+
+## Repository Structure
+
+algorithms/, terra/, chemistry/, machine_learning/
+
+## Getting Started
+
+Inspect the existing material and original instructions below. Current execution and dependency compatibility have not been independently verified.
+
+## Project Status and Limitations
+
+Educational or reference material; not presented as production-ready software or evidence of authorship of upstream code.
+
+## References and Attribution
+
+Original documentation is retained below, including upstream credits and instructions.
+
 # Qiskit Community Tutorials
 
 [![License](https://img.shields.io/github/license/Qiskit/qiskit-tutorials.svg?style=popout-square)](https://opensource.org/licenses/Apache-2.0)
@@ -49,3 +71,4 @@ file](https://github.com/Qiskit/qiskit/blob/master/Qiskit.bib).
 ## License
 
 [Apache License 2.0](LICENSE.txt)
+
